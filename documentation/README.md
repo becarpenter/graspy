@@ -3,7 +3,7 @@
 
 Overview of GRASP: see [GRASP-intro.pdf](./GRASP-intro.pdf).
 
-Tutorial: [GRASP-tutorial.pdf](https://github.com/becarpenter/graspdoc/blob/main/GRASP-tutorial.pdf)
+Tutorial: [GRASP-tutorial.pdf](./GRASP-tutorial.pdf)
 
 Documentation of this code: see [graspy.pdf](./graspy.pdf).
 
